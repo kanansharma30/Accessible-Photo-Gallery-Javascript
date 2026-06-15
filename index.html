@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wildlife Wonders Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="addTabFocus()">
+
+<header>
+    <h1>Wildlife Wonders Gallery</h1>
+    <p>Interactive animal gallery with keyboard accessibility.</p>
+</header>
+
+<main>
+
+<div id="image">
+    Hover over or focus on an image below to display here.
+</div>
+
+<div class="gallery">
+
+
+<img src="images/tiger.jpg"
+alt="A tiger sitting calmly in the forest"
+onmouseover="upDate(this)"
+onmouseleave="unDo()"
+onfocus="upDate(this)"
+onblur="unDo()">
+
+<img src="images/lion.jpg"
+alt="A lion resting on a tree bark in the grasslands"
+onmouseover="upDate(this)"
+onmouseleave="unDo()"
+onfocus="upDate(this)"
+onblur="unDo()">
+
+<img src="images/wolf.jpg"
+alt="A wolf walking through snowy mountains"
+onmouseover="upDate(this)"
+onmouseleave="unDo()"
+onfocus="upDate(this)"
+onblur="unDo()">
+
+<img src="images/elephant.jpg"
+alt="An elephant standing in a dry forest area"
+onmouseover="upDate(this)"
+onmouseleave="unDo()"
+onfocus="upDate(this)"
+onblur="unDo()">
+
+<img src="images/eagle.jpg"
+alt="An eagle flying high in the sky"
+onmouseover="upDate(this)"
+onmouseleave="unDo()"
+onfocus="upDate(this)"
+onblur="unDo()">
+
+<img src="images/panda.jpg"
+alt="A panda peeking from behind a tree"
+onmouseover="upDate(this)"
+onmouseleave="unDo()"
+onfocus="upDate(this)"
+onblur="unDo()">
+
+
+</div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
